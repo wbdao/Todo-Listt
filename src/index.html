@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>ToDo App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <div class="container">
+    <h1 class="head_title">ToDo App</h1>
+
+
+    <!-- إضافة مشروع جديد -->
+    <form id="add-project-form">
+      <input type="text" name="project-name" placeholder="New Project name" required>
+      <button type="submit">Add Project</button>
+    </form>
+
+    <!-- قائمة المشاريع -->
+     <h3>Projects</h3>
+    <div id="project-list" class="project-list">
+      <!-- يتم عرض المشاريع هنا -->
+    </div>
+
+    <!-- إضافة مهمة جديدة -->
+    <form id="add-todo-form">
+      <h2>Add Task</h2>
+      <input type="text" name="todo-title" placeholder="Title" required>
+      <textarea name="todo-description" placeholder="Description"></textarea>
+      <input type="date" name="todo-dueDate" required>
+      <select name="todo-priority" required>
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+      </select>
+      <textarea name="todo-notes" placeholder="Notes"></textarea>
+      <button type="submit">Add Task</button>
+    </form>
+
+    <!-- فلترة المهام حسب التاريخ -->
+      <div class="todo-filter">
+        <label for="todo-filter">Filter by Date:</label>
+        <select id="todo-filter">
+          <option value="all">ِAll Tasks</option>
+          <option value="upcoming">Upcoming Tasks </option>
+          <option value="expired">expired Tasks</option>
+        </select>
+
+        <label for="priority-filter">Perioty Filter :</label>
+        <select id="priority-filter">
+          <option value="all">All</option>
+          <option value="high">High</option>
+          <option value="medium">Medium</option>
+          <option value="low">Low</option>
+        </select>
+      </div>
+
+
+    <!-- قائمة المهام -->
+     <h2>Task</h2>
+    <div id="todo-list" class="todo-list">
+      
+      <!-- يتم عرض المهام هنا -->
+    </div>
+
+    <!-- تفاصيل المهمة -->
+    <div id="todo-details" class="todo-details">
+      <h2>Task Details</h2>
+      <!-- يتم عرض التفاصيل هنا -->
+    </div>
+  </div>
+
+</body>
+</html>

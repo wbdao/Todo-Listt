@@ -1,0 +1,150 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+  direction: ltr;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2, h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+h1.head_title{
+    text-align: center;
+}
+
+form {
+  margin-bottom: 20px;
+  background-color: #eef;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+form input,
+form textarea,
+form select,
+form button {
+  display: block;
+  width: 98%;
+  margin-top: 10px;
+  padding: 8px;
+  font-size: 16px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #0056b3;
+}
+
+.project-list,
+.todo-list,
+.todo-details {
+  margin-bottom: 20px;
+}
+
+.project-item,
+.todo-item {
+  background-color: #fafafa;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  transition: background-color 0.3s;
+}
+
+.project-item:hover,
+.todo-item:hover {
+  background-color: #e0e0e0;
+}
+
+.project-item span,
+.todo-item span {
+  flex-grow: 1;
+  font-weight: bold;
+}
+
+.project-item button,
+.todo-item button {
+  padding: 5px 10px;
+  font-size: 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.todo-item button:first-of-type {
+  background-color: #28a745;
+  color: white;
+}
+
+.todo-item button:nth-of-type(2) {
+  background-color: #ffc107;
+  color: white;
+}
+
+.todo-item button:last-of-type {
+  background-color: #dc3545;
+  color: white;
+}
+
+.project-item button:nth-of-type(1) {
+  background-color: #ffc107;
+  color: white;
+}
+
+.project-item button:nth-of-type(2) {
+  background-color: #dc3545;
+  color: white;
+}
+
+.todo-details {
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.todo-filter {
+  margin: 20px 0;
+  padding: 10px;
+  background-color: #eef;
+  border-radius: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.todo-filter label {
+  font-weight: bold;
+  color: #333;
+}
+
+.todo-filter select {
+  padding: 8px;
+  font-size: 16px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+}
